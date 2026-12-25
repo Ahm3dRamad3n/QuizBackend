@@ -73,6 +73,7 @@ builder.Services.AddSingleton(_ => new Google.Cloud.Firestore.FirestoreDbBuilder
 builder.Services.AddSingleton<BanManager>();
 builder.Services.AddScoped<FirestoreDataStore>();
 builder.Services.AddHttpClient<EmailAlertService>();
+builder.Services.AddHostedService<ExpiredQuizCleanupService>();
 
 // إعداد الـ Rate Limiter مع تحديثات الـ BanManager الجديدة
 builder.Services.AddRateLimiter(options =>
