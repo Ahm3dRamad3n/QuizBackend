@@ -38,6 +38,9 @@ Thumbs.db
 appsettings.Development.json
 appsettings.Local.json
 secrets.json
+**/Properties/PublishProfiles/
+**/Properties/ServiceDependencies/
+*.pubxml
 
 # NuGet Packages
 *.nupkg
@@ -59,6 +62,3 @@ secrets.json
 _ReSharper*/
 *.[Rr]e[Ss]harper
 *.DotSettings.user
-
-# Security: Ignore environment files
-.env
